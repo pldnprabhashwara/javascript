@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listeners</title>
+</head>
+
+<body>
+    <h1>Event Listeners</h1>
+
+    <button id="myButton">Click Me</button>
+
+    <input type="text" id="myInput">
+
+    <script>
+
+        let myButton = document.getElementById("myButton");
+
+        myButton.addEventListener("click", function () {
+            console.log("Hello");
+        });
+
+        myButton.addEventListener("dblclick", function () {
+            console.log("Double Click");
+        });
+
+        myButton.addEventListener("mouseenter", function () {
+            console.log("Mouse Enter");
+        });
+
+        myButton.addEventListener("mouseleave", function () {
+            console.log("Mouse Leave");
+        });
+
+
+        myButton.onfocus = function () {
+            console.log("Focus on button");
+        };
+
+        const myInput = document.getElementById("myInput");
+
+        myInput.onfocus = function () {
+            console.log("another focus");
+        };
+        //we can use function parameters to declare some information this code.
+        myInput.addEventListener("change", function () {
+            console.log("Input changed");
+        });
+
+        myInput.addEventListener("keyup", function (e) {
+            console.log("Keyup");
+            console.log(e.key);
+        });
+
+        myInput.addEventListener("keydown", function (e) {
+            if (e.key == 's') {
+                e.preventDefault();
+            }
+            console.log(e.key);
+        });
+
+        window.addEventListener("resize", function (e) {
+            console.log("x");
+        });
+
+    </script>
+
+</body>
+
+</html>

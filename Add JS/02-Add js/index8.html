@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops and Iteration</title>
+</head>
+
+<body>
+    <h1>Loops and Iteration</h1>
+    <ul id="list">
+        <li>First line</li>
+    </ul>
+
+    <div id="result"></div>
+    <script>
+        //For loop
+        for (let i = 0; i < 5; i++) {
+            let list = document.getElementById("list");
+            let li = document.createElement("li");
+            let text = document.createTextNode("test");
+            li.appendChild(text);
+            list.appendChild(li);
+        }
+
+        //While loop
+        let x = 0;
+        while (x < 5) {
+            let list = document.getElementById("list");
+            let li = document.createElement("li");
+            let text = document.createTextNode("X value is " + x);
+            li.appendChild(text);
+            list.appendChild(li);
+            x++;
+
+        }
+
+        //Do while loop
+        x = 0;
+        do {
+            let list = document.getElementById("list");
+            let li = document.createElement("li");
+            let text = document.createTextNode("X value is " + x);
+            li.appendChild(text);
+            list.appendChild(li);
+            x++;
+        } while (x < 12);
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope</title>
+    <script>
+        let globalScope = "This is Global Scope Variable";// meka global scope variable ekak.
+        /*
+            function test() {
+                let localScope = "This is Local Scope Variable";
+                console.log(globalScope);
+                console.log(localScope);
+            }
+    
+            test();
+            console.log(globalScope);
+            console.log(localScope);
+    
+        */
+
+        function test() {
+            let functionScope = "Changed";// meka function scope variable ekak.
+            console.log(functionScope);
+        }
+
+        test();
+        console.log(globalScope);
+
+        {
+            let myName = "Saman";
+            console.log(myName);// api eliye meka liwwoth declair wenne na, blocks scope meke nama.
+        }
+
+    </script>
+
+</head>
+
+<body>
+    <h1>Scope</h1>
+
+</body>
+
+</html>

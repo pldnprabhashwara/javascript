@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable and operation</title>
+</head>
+
+<body>
+    <h1>Variable and operation</h1>
+    <script>
+        let myString = "Hello World";
+        let myNumber = 12;
+        let myBoolean = true;
+        myBoolean = false;
+        let myNull = null;
+        let myUndefined = undefined;
+        let myobject = {
+            name: "Kamal",
+            age: 25
+        }
+
+        let myArray = [1, 2, 3, 4, 5];
+        let myFunction = function () {
+            console.log("target");
+        }
+
+        console.log(myobject);
+        console.log(typeof myobject);
+        console.log(typeof myFunction);
+
+        //operations
+
+        let a = 10;
+        let b = 20;
+        console.log(a + b);
+        console.log(a - b);
+        console.log(a * b);
+        console.log(a / b);
+        console.log(a % b);
+
+        let x = a * b;
+        console.log(x);
+
+        console.log(10 % 3);
+
+        //increment
+        a++;
+        console.log(a);
+
+        b++;
+        console.log(b);
+
+        //decrement
+        a--;
+        console.log(a);
+
+        b--;
+        console.log(b);
+
+        a--;
+        console.log(a);
+
+        b--;
+        console.log(b);
+
+        //
+
+        let firstName = "Saman";
+        let LastName = "Kumara";
+        let fullName = firstName + " " + LastName;
+        console.log(fullName);
+
+
+        a += 10;
+        console.log(a);
+
+        b -= 10;
+        console.log(b);
+
+        a *= 10;
+        console.log(a);
+
+        b /= 10;
+        console.log(b);
+
+        a %= 10;
+        console.log(a);
+
+        b %= 10;
+        console.log(b);
+
+
+        let val1 = 10;
+        let val2 = 20;
+        console.log(val1 == val2);
+        console.log(val1 != val2);
+        console.log(val1 > val2);
+        console.log(val1 < val2);
+        console.log(val1 >= val2);
+        console.log(val1 <= val2);
+
+        // AND (&&) OR (||) NOT (!)
+
+        let val3 = true;
+        let val4 = false;
+        console.log(val3 && val4);
+        console.log(val3 || val4);
+        console.log(!val3);
+
+
+    </script>
+</body>
+
+</html>

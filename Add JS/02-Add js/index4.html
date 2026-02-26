@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js objects</title>
+    <script>
+        let student = {
+            name: "Saman",
+            age: 18,
+            sayHi: function () {
+                console.log("Hi");
+                console.log("hi... My name is " + this.name)
+            }
+        }
+
+        let student2 = {
+            name: "Kamal"
+        }
+        console.log(student.name);
+        console.log(student.age);
+        student.sayHi();
+
+        student.age = 20;
+        console.log(student.age);
+
+        student.sayHello = function () {
+            console.log("Hello");
+        }
+        student.sayHello();
+        delete student.age;
+        console.log(student);
+
+        //console.clear is a object method.
+        //error ekak output karanna oni nam apita puluwan console.error use karanna.
+
+        //commom object methods
+
+        console.log(Object.keys(student));
+        console.log(Object.values(student));
+        console.log(Object.entries(student));
+
+        Object.assign(student2, student);
+        console.log(student2);
+
+        const person = new Object({
+            firstName: "John",
+            lastName: "Doe",
+            age: 50,
+            eyeColor: "blue"
+        });
+
+    </script>
+
+</head>
+
+<body>
+    <h1>Objects</h1>
+</body>
+
+</html>

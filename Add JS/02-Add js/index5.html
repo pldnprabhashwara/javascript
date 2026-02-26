@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model</title>
+
+</head>
+
+<body>
+
+    <h1 id="title">
+        Document Object Model
+    </h1>
+
+
+    <p id="text" class="paragraph">
+        Text
+    </p>
+
+
+    <button>
+        Click Me
+    </button>
+    <p>
+        Text
+    </p>
+
+    <script>
+        let titleElement = document.getElementById("title");
+        console.log(titleElement.innerHTML);
+        titleElement.innerHTML = "Hello World";
+        let paragraph = document.getElementsByClassName("paragraph");
+
+        let textList = document.getElementsByTagName("p");
+        console.log(textList);
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>

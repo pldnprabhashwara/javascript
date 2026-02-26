@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional statement</title>
+</head>
+
+<body>
+    <h1>
+        Conditional statement
+    </h1>
+    Age:
+    <input type="text" id="age">
+    <button onclick="checkInput()">Click me </button>
+    <br>
+    <br>
+    District
+    <select id="district">
+        <option value="Colombo">Colombo</option>
+        <option value="Kandy">Kandy</option>
+        <option value="Kurunegala">Kurunegala</option>
+        <option value="Kegalle">Kegalle</option>
+        <option value="Other">Other</option>
+    </select>
+    <button onclick="checkDistrict()">
+        Check District
+    </button>
+    <script>
+        function checkInput() {
+            let age = document.getElementById("age").value;
+            age = age == "" ? 0 : age;
+            console.log(age);
+            if (age > 18) {
+                console.log("Older than 18");
+            } else {
+                console.log("You are not eligible");
+            }
+        }
+        function checkDistrict() {
+            let district = document.getElementById("district").value;
+            console.log(district);
+            /*     if (district == "Colombo") {
+                     console.log("You are from Colombo");
+                 }
+                 if(district == "Kandy"){
+                     console.log("You are from Kandy");
+                 }
+                 if(district == "Kurunegala"){
+                     console.log("You are from Kurunegala");
+                 }
+                 if(district == "Kegalle"){
+                     console.log("You are from Kegalle");
+                 }*/
+            switch (district) {
+                case "Colombo":
+                    console.log("You are from Colombo");
+                    break;
+                case "Kandy":
+                    console.log("You are from Kandy");
+                    break;
+                case "Kurunegala":
+                    console.log("You are from Kurunegala");
+                    break;
+                case "Kegalle":
+                    console.log("You are from Kegalle");
+                    break;
+                default:
+                    console.log("You are from other district");
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

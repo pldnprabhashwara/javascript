@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison and Logical operators</title>
+</head>
+
+<body>
+    <label for="input">Input 1</label>
+    <input type="text" id="input1">
+    <br>
+    <br>
+    <label for="input2">Input 2</label>
+    <input type="text" id="input2">
+    <br>
+    <br>
+    <button onclick="compare()">
+        Compare
+    </button>
+    <h1>
+        Comparison and Logical operators
+    </h1>
+    <div id="result"></div>
+
+    <script>
+        function compare() {
+            let val1 = document.getElementById("input1").value;
+            let val2 = document.getElementById("input2").value;
+            val1 = Number(val1);
+            val2 = Number(val2);
+            console.log("Inputs: ", typeof val1, typeof val2)
+            let output = ' ';
+            if (val1 == val2) {
+                output = "Input 1 == Input 2 <br>";
+            }
+
+
+            if (val1 === val2) {
+                output += "Input 1 === Input 2 <br>";
+            }
+
+            if (val1 != val2) {
+                output += "Input 1 != Input 2 <br>";
+            }
+
+            if (val1 !== val2) {
+                output += "Input 1 !== Input 2 <br>";
+            }
+
+            if (val1 > val2) {
+                output += "Input 1 > Input 2 <br>";
+            }
+
+            if (val1 < val2) {
+                output += "Input 1 < Input 2 <br>";
+            }
+
+            if (val1 >= val2) {
+                output += "Input 1 >= Input 2 <br>";
+            }
+
+            if (val1 <= val2) {
+                output += "Input 1 <= Input 2 <br>";
+            }
+
+            output += "---------------------------- <br>";
+            //Logical operators
+            if (val1 > 10 && val2 > 10) {
+                output += "Input 1 and Input 2 are true <br>";
+            }
+            if (val1 > 10 || val2 > 10) {
+                output += "Input 1 or Input 2 are true <br>";
+            }
+            document.getElementById("result").innerHTML = output;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

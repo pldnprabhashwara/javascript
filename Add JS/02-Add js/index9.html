@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Boxes</title>
+</head>
+
+<body>
+    <h1>Message Boxes</h1>
+
+    <button onclick="showprompt()">
+        Prompt
+    </button>
+
+    <button onclick="showalert()">
+        Alert
+    </button>
+
+    <button onclick="showconfirm()">
+        Confirm
+    </button>
+
+    <div id="result">
+        My Text
+    </div>
+
+    <script>
+
+        function showprompt() {
+            let name = prompt("Enter your name");
+            console.log(typeof name);
+        }
+
+        function showalert() {
+            alert("Hello");
+        }
+
+        function showconfirm() {
+            let isOk = confirm("Are you sure?");
+            console.log(isOk);
+            console.log(typeof isOk);
+
+            if (isOk) {
+                document.getElementById("result").innerHTML = "You clicked OK";
+            } else {
+                document.getElementById("result").innerHTML = "You clicked Cancel";
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+
+<body>
+    <h1>Functions</h1>
+    <script>
+        function displayName(firstName, lastName) {
+            console.log(firstName + " " + lastName);
+        }
+        displayName("Saman", "Kumara");
+        displayName("Kamal", "Perera");
+        displayName("Nimal", "Perera");
+
+
+        function displayOne(firstName, lastName) {
+            console.log("First Name is " + firstName);
+            console.log("Last Name is " + lastName);
+            console.log("-------------------");
+        }
+
+        displayOne("Saman", "Kumara");
+        displayOne("Kamal", "Perera");
+        displayOne("Nimal", "Perera");
+
+        //return value
+
+        function getName(fullName, age) {
+            let output = fullName + " is " + age + " years old";
+            console.log(output);
+        }
+
+        getName("Saman", 25);
+        getName("Kamal", 30);
+        getName("Nimal", 35);
+
+
+
+        function getInfo(fullName, age) {
+            let output = fullName + " is " + age + " years old";
+            return output;
+        }
+
+        let info = getInfo("Saman", 25);
+        console.log(info);
+        info = getInfo("Kamal", 30);
+        console.log(info);
+        info = getInfo("Nimal", 35);
+        console.log(info);
+
+
+
+    </script>
+</body>
+
+</html>
